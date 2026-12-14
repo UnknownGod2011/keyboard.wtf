@@ -1,0 +1,8 @@
+{
+  "sourceCommit": "db5658ef0b29d99e23e5b93a3059dade5827a56a",
+  "version": "1.4.24",
+  "buildDateUtc": "2026-12-14T01:01:36.8477563+00:00",
+  "installer": "keyboard-wtf-setup.exe",
+  "installerSha256": "2abb603cc84ae3fb345b1b826706a600bfa604d5eb89e94b2c6db02f10c0cfcd",
+  "signingKeyId": "kwt-release-2026-01"
+}

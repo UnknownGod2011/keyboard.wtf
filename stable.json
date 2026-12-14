@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "version": "1.4.24",
+  "minimumVersion": "1.4.21",
+  "publishedAt": "2026-12-14T01:01:38.7421583+00:00",
+  "packageUrl": "https://github.com/UnknownGod2011/keyboard.wtf/releases/download/v1.4.24/keyboard-wtf-setup.exe",
+  "sha256": "2abb603cc84ae3fb345b1b826706a600bfa604d5eb89e94b2c6db02f10c0cfcd",
+  "sizeBytes": 95355249,
+  "releaseNotes": "# keyboard.wtf 1.4.24 for Windows\n\n- Open the new Home and Settings window, take Luma\u2019s guided tour and preview a Jarvis voice before applying it.\n- Select text and press Ctrl\u002BAlt\u002BG for Cursivis Go. Choose Smart for a direct result or Guided for contextual actions. With no selection, drag to snip a region on supported screens.\n- Ask Jarvis to illustrate an explanation or use the cursor to ask about a specific region. Visuals depend on the selected provider and screen permissions.\n- Follow supported Codex tasks in the desktop panel, respond to questions and open verified results. Agent tasks use your connected provider account.\n\n## Before updating\n\nManaged Jarvis voice may be unavailable during the model transition. Personal users can select Gemini 3.8 Live with their own eligible API key. Provider usage may incur charges. Connector availability depends on provider authorization. Private review permissions do not transfer to this public build.\n\nThe Windows x64 installer is unsigned and Windows may show an unknown-publisher warning. The update manifest is signed separately. Chrome Helper installs separately from the Chrome Web Store. A clean install through reboot and an in-place upgrade have not yet been verified on this release.\n",
+  "keyId": "kwt-release-2026-01",
+  "signature": "ul7Sv6jVG5Wf5Imoyxnl/Ja/T2Y\u002BC1EBPHh92\u002BuSpwDpx7VM0dUYLtIzsQGuasIRItCnkpAPqSuD43tPrGmPQQ=="
+}
