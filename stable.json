@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "version": "1.4.25",
+  "minimumVersion": "1.4.21",
+  "publishedAt": "2026-12-20T18:17:47.6080219+00:00",
+  "packageUrl": "https://github.com/UnknownGod2011/keyboard.wtf/releases/download/v1.4.25/keyboard-wtf-setup.exe",
+  "sha256": "03e5d6aed1fb1e01035705443e96ed78bf8ee73652bbe19863b2e412c116d6d4",
+  "sizeBytes": 95522680,
+  "releaseNotes": "# keyboard.wtf 1.4.25 for Windows\n\n- Select text and press Ctrl\u002BAlt\u002BG for Cursivis Go. Smart infers the likely task and copies the result. Guided offers contextual actions and a Custom Task. With no text selected, drag a snip or click to copy a pixel\u2019s HEX colour.\n- Ask Jarvis about a screen region or request a visual explanation. Availability depends on your AI provider, device permissions and the content being captured.\n- Explore shopping results with Channel3. Compare options and open a listing from the results panel. Some links may earn us a commission.\n- Review connected services in Settings. Availability depends on the service and your account. New Google connector sign-ins are unavailable during verification. Signing in to keyboard.wtf and using the Chrome Helper are separate.\n- Review your plan and credits in Account \u0026 usage. Personal mode uses your own eligible API key. Managed usage requires an eligible plan and sufficient credits.\n\n## Before updating\n\nThis release is for Windows x64. The installer does not have a Windows publisher signature. Windows may display an unknown-publisher warning. The update manifest is signed separately. Install Chrome Helper separately from the Chrome Web Store. Private reviewer access does not transfer to the public build.\n",
+  "keyId": "kwt-release-2026-01",
+  "signature": "4jcqRFL6IioTkSdXxlI1tyKzSoLtFm7WjVZM5DPfIBP\u002BHKi3Cpu6pBNlnH8hK4CXvJ8rqDx\u002BXWEQBXrOUEBpGg=="
+}
